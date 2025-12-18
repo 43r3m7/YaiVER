@@ -14,7 +14,7 @@
 ### 🖥️ Modern Arayüz
 Kullanıcı dostu, karanlık mod destekli arayüz ile yapay zeka ile sohbet edin.
 
-![YaiVER Arayüzü](images/arayuz.png)
+![YaiVER Arayüzü](images/arayüz.png)
 
 ### 📧 E-Posta Bildirim Sistemi
 Hatırlatmalarınız sadece masaüstüne değil, anında cebinize E-Posta olarak gelir.
